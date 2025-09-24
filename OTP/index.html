@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OTP Generator</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+</head>
+<body>
+    <div class="container">
+        <div class="otpContainer">
+            <h2 class="otpTitle">OTP verification</h2>
+            <div>Please type the verification code sent to</div>
+            <div id="mobileNumber"></div>
+            <div class="otpTime">
+                 <div>The Otp will expire in</div>
+                 <div id="time"></div>
+            </div>
+            <div class="otpInput">
+                <input type="number"></input>
+                <input type="number" disabled></input>
+                <input type="number" disabled></input>
+                <input type="number" disabled></input>
+            </div>
+            <button >Verify OTP</button>
+            <div class="requestContainer">
+                 <div>Didnot receive the code?</div>
+                 <a href="" target="">Request again</a>
+            </div>
+        </div>
+    </div>
+    <script src="./script.jsx"></script>
+</body>
+
+</html>

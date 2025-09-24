@@ -1,0 +1,37 @@
+body {
+  display: flex;
+  font-family: "Times New Roman", Times, serif;
+  flex-direction: column;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+span {
+  padding: 10px;
+  color: grey;
+  font-size: 36px;
+}
+.ratingHover {
+  color: green;
+  cursor: pointer;
+}
+
+.clickRating {
+  color: green;
+  cursor: pointer;
+}
+
+.ratingCountContainer {
+  display: flex;
+  flex-direction: row;
+  font-size: 24px;
+}
+
+.ratingText {
+  letter-spacing: 1px;
+}
